@@ -1,1 +1,1 @@
-# lab
+# Simple Interest Calculator
